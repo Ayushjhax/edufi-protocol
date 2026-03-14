@@ -1,0 +1,9 @@
+/Users/ayush/Desktop/PLANED/edufi-protocol/target/sbpf-solana-solana/release/deps/spl_associated_token_account_client-74ee8c534f82266c.d: /Users/ayush/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/spl-associated-token-account-client-2.0.0/src/lib.rs /Users/ayush/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/spl-associated-token-account-client-2.0.0/src/address.rs /Users/ayush/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/spl-associated-token-account-client-2.0.0/src/instruction.rs
+
+/Users/ayush/Desktop/PLANED/edufi-protocol/target/sbpf-solana-solana/release/deps/libspl_associated_token_account_client-74ee8c534f82266c.rlib: /Users/ayush/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/spl-associated-token-account-client-2.0.0/src/lib.rs /Users/ayush/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/spl-associated-token-account-client-2.0.0/src/address.rs /Users/ayush/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/spl-associated-token-account-client-2.0.0/src/instruction.rs
+
+/Users/ayush/Desktop/PLANED/edufi-protocol/target/sbpf-solana-solana/release/deps/libspl_associated_token_account_client-74ee8c534f82266c.rmeta: /Users/ayush/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/spl-associated-token-account-client-2.0.0/src/lib.rs /Users/ayush/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/spl-associated-token-account-client-2.0.0/src/address.rs /Users/ayush/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/spl-associated-token-account-client-2.0.0/src/instruction.rs
+
+/Users/ayush/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/spl-associated-token-account-client-2.0.0/src/lib.rs:
+/Users/ayush/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/spl-associated-token-account-client-2.0.0/src/address.rs:
+/Users/ayush/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/spl-associated-token-account-client-2.0.0/src/instruction.rs:

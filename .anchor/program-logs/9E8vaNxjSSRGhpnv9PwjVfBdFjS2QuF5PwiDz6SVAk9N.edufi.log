@@ -1,0 +1,728 @@
+Streaming transaction logs mentioning 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N. Confirmed commitment
+Transaction executed in slot 24:
+  Signature: WX9EN1j2jf624Kf8zhmLwxxeNbUBADsiJtsoQziDsZnpeiHeQHy1tvxoj2ekrozjiMUXoT2Cj1pWGRpjxf6FUn6
+  Status: Ok
+  Log Messages:
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N invoke [1]
+    Program log: Instruction: InitializeVault
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: InitializeMint2
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 2780 of 193675 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N consumed 15856 of 200000 compute units
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N success
+Transaction executed in slot 24:
+  Signature: 5BYvhDgPL236eAKAhm4TCvuGNNBhm4oRADL1Bm3u1PwrPQXVGCzM4CNFmSje1eADkWYTcqeWzE7ifqbAy5W84p2b
+  Status: Ok
+  Log Messages:
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N invoke [1]
+    Program log: Instruction: Invest
+    Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL invoke [2]
+    Program log: Create
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]
+    Program log: Instruction: GetAccountDataSize
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 1595 of 183094 compute units
+    Program return: TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA pQAAAAAAAAA=
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program 11111111111111111111111111111111 invoke [3]
+    Program 11111111111111111111111111111111 success
+    Program log: Initialize the associated token account
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]
+    Program log: Instruction: InitializeImmutableOwner
+    Program log: Please upgrade to SPL Token 2022 for immutable owner support
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 1405 of 176589 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]
+    Program log: Instruction: InitializeAccount3
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4214 of 172758 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 21775 of 190015 compute units
+    Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL success
+    Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL invoke [2]
+    Program log: Create
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]
+    Program log: Instruction: GetAccountDataSize
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 1595 of 154344 compute units
+    Program return: TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA pQAAAAAAAAA=
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program 11111111111111111111111111111111 invoke [3]
+    Program 11111111111111111111111111111111 success
+    Program log: Initialize the associated token account
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]
+    Program log: Instruction: InitializeImmutableOwner
+    Program log: Please upgrade to SPL Token 2022 for immutable owner support
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 1405 of 147839 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]
+    Program log: Instruction: InitializeAccount3
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4214 of 144010 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 20174 of 159687 compute units
+    Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: Transfer
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4645 of 131499 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: MintTo
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4492 of 125052 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program data: CPFf+3LHZ4zbRaRy9H55VQhyoLlasJxsElZ6F8zi5m12s60sj9oDIQDyBSoBAAAAAA==
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N consumed 80688 of 200000 compute units
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N success
+Transaction executed in slot 25:
+  Signature: 5BYvhDgPL236eAKAhm4TCvuGNNBhm4oRADL1Bm3u1PwrPQXVGCzM4CNFmSje1eADkWYTcqeWzE7ifqbAy5W84p2b
+  Status: Ok
+  Log Messages:
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N invoke [1]
+    Program log: Instruction: Invest
+    Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL invoke [2]
+    Program log: Create
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]
+    Program log: Instruction: GetAccountDataSize
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 1595 of 183094 compute units
+    Program return: TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA pQAAAAAAAAA=
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program 11111111111111111111111111111111 invoke [3]
+    Program 11111111111111111111111111111111 success
+    Program log: Initialize the associated token account
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]
+    Program log: Instruction: InitializeImmutableOwner
+    Program log: Please upgrade to SPL Token 2022 for immutable owner support
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 1405 of 176589 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]
+    Program log: Instruction: InitializeAccount3
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4214 of 172758 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 21775 of 190015 compute units
+    Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL success
+    Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL invoke [2]
+    Program log: Create
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]
+    Program log: Instruction: GetAccountDataSize
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 1595 of 154344 compute units
+    Program return: TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA pQAAAAAAAAA=
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program 11111111111111111111111111111111 invoke [3]
+    Program 11111111111111111111111111111111 success
+    Program log: Initialize the associated token account
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]
+    Program log: Instruction: InitializeImmutableOwner
+    Program log: Please upgrade to SPL Token 2022 for immutable owner support
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 1405 of 147839 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]
+    Program log: Instruction: InitializeAccount3
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4214 of 144010 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 20174 of 159687 compute units
+    Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: Transfer
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4645 of 131499 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: MintTo
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4492 of 125052 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program data: CPFf+3LHZ4zbRaRy9H55VQhyoLlasJxsElZ6F8zi5m12s60sj9oDIQDyBSoBAAAAAA==
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N consumed 80688 of 200000 compute units
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N success
+Transaction executed in slot 25:
+  Signature: 34uKtZFVyeFRcChh7ajzMV8goyjyzEMJn3j7excVraYE6NcnnY8BiKWBzyAHXQsWaHirKstzWbEHboUsVeXdLQ3c
+  Status: Ok
+  Log Messages:
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N invoke [1]
+    Program log: Instruction: Invest
+    Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL invoke [2]
+    Program log: Create
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]
+    Program log: Instruction: GetAccountDataSize
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 1595 of 178841 compute units
+    Program return: TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA pQAAAAAAAAA=
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program 11111111111111111111111111111111 invoke [3]
+    Program 11111111111111111111111111111111 success
+    Program log: Initialize the associated token account
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]
+    Program log: Instruction: InitializeImmutableOwner
+    Program log: Please upgrade to SPL Token 2022 for immutable owner support
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 1405 of 172336 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]
+    Program log: Instruction: InitializeAccount3
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4214 of 168507 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 21674 of 185684 compute units
+    Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: Transfer
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4645 of 154496 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: MintTo
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4492 of 148049 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program data: CPFf+3LHZ4yQ20LrJE/UE6AiYLY4MIK39pJp1jsKgp1dAJceEfufUQDyBSoBAAAAAA==
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N consumed 57691 of 200000 compute units
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N success
+Transaction executed in slot 26:
+  Signature: 34uKtZFVyeFRcChh7ajzMV8goyjyzEMJn3j7excVraYE6NcnnY8BiKWBzyAHXQsWaHirKstzWbEHboUsVeXdLQ3c
+  Status: Ok
+  Log Messages:
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N invoke [1]
+    Program log: Instruction: Invest
+    Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL invoke [2]
+    Program log: Create
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]
+    Program log: Instruction: GetAccountDataSize
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 1595 of 178841 compute units
+    Program return: TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA pQAAAAAAAAA=
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program 11111111111111111111111111111111 invoke [3]
+    Program 11111111111111111111111111111111 success
+    Program log: Initialize the associated token account
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]
+    Program log: Instruction: InitializeImmutableOwner
+    Program log: Please upgrade to SPL Token 2022 for immutable owner support
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 1405 of 172336 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]
+    Program log: Instruction: InitializeAccount3
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4214 of 168507 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 21674 of 185684 compute units
+    Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: Transfer
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4645 of 154496 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: MintTo
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4492 of 148049 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program data: CPFf+3LHZ4yQ20LrJE/UE6AiYLY4MIK39pJp1jsKgp1dAJceEfufUQDyBSoBAAAAAA==
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N consumed 57691 of 200000 compute units
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N success
+Transaction executed in slot 26:
+  Signature: Cz7XwTPuyh2pkLQV4hmJFDNeR5g9GwoaJjjhSkvRqVijhGaAoGXpLYMRbtxH7qnohxxWpetXj6n3mbUgYmnNZti
+  Status: Ok
+  Log Messages:
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N invoke [1]
+    Program log: Instruction: Invest
+    Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL invoke [2]
+    Program log: Create
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]
+    Program log: Instruction: GetAccountDataSize
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 1595 of 178839 compute units
+    Program return: TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA pQAAAAAAAAA=
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program 11111111111111111111111111111111 invoke [3]
+    Program 11111111111111111111111111111111 success
+    Program log: Initialize the associated token account
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]
+    Program log: Instruction: InitializeImmutableOwner
+    Program log: Please upgrade to SPL Token 2022 for immutable owner support
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 1405 of 172334 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]
+    Program log: Instruction: InitializeAccount3
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4214 of 168505 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 21674 of 185682 compute units
+    Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: Transfer
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4645 of 152994 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: MintTo
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4492 of 146547 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program data: CPFf+3LHZ4xYv45VEcGAF1mA4ataCO8a5bDXaCjSQmQEZTWDoHh5AgBe0LIAAAAAAQ==
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N consumed 59195 of 200000 compute units
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N success
+Transaction executed in slot 27:
+  Signature: Cz7XwTPuyh2pkLQV4hmJFDNeR5g9GwoaJjjhSkvRqVijhGaAoGXpLYMRbtxH7qnohxxWpetXj6n3mbUgYmnNZti
+  Status: Ok
+  Log Messages:
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N invoke [1]
+    Program log: Instruction: Invest
+    Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL invoke [2]
+    Program log: Create
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]
+    Program log: Instruction: GetAccountDataSize
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 1595 of 178839 compute units
+    Program return: TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA pQAAAAAAAAA=
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program 11111111111111111111111111111111 invoke [3]
+    Program 11111111111111111111111111111111 success
+    Program log: Initialize the associated token account
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]
+    Program log: Instruction: InitializeImmutableOwner
+    Program log: Please upgrade to SPL Token 2022 for immutable owner support
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 1405 of 172334 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]
+    Program log: Instruction: InitializeAccount3
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4214 of 168505 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 21674 of 185682 compute units
+    Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: Transfer
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4645 of 152994 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: MintTo
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4492 of 146547 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program data: CPFf+3LHZ4xYv45VEcGAF1mA4ataCO8a5bDXaCjSQmQEZTWDoHh5AgBe0LIAAAAAAQ==
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N consumed 59195 of 200000 compute units
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N success
+Transaction executed in slot 27:
+  Signature: 4p4nw4kefdWDyLDjbv8hSw4hDU9ZUerVt6tzgAZMGf1b6FHmGdCRUcPry997QSZ1ZrckUP9pcNu7RU4Hh7AcVddc
+  Status: Ok
+  Log Messages:
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N invoke [1]
+    Program log: Instruction: Invest
+    Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL invoke [2]
+    Program log: Create
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]
+    Program log: Instruction: GetAccountDataSize
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 1595 of 166839 compute units
+    Program return: TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA pQAAAAAAAAA=
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program 11111111111111111111111111111111 invoke [3]
+    Program 11111111111111111111111111111111 success
+    Program log: Initialize the associated token account
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]
+    Program log: Instruction: InitializeImmutableOwner
+    Program log: Please upgrade to SPL Token 2022 for immutable owner support
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 1405 of 160334 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]
+    Program log: Instruction: InitializeAccount3
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4214 of 156505 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 27674 of 179682 compute units
+    Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: Transfer
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4645 of 134994 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: MintTo
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4492 of 128547 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program data: CPFf+3LHZ4whzG+NGKjJBAariDiGAFH6LZi6SBib/JpPqQpmeOHypwBe0LIAAAAAAQ==
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N consumed 77195 of 200000 compute units
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N success
+Transaction executed in slot 28:
+  Signature: 4p4nw4kefdWDyLDjbv8hSw4hDU9ZUerVt6tzgAZMGf1b6FHmGdCRUcPry997QSZ1ZrckUP9pcNu7RU4Hh7AcVddc
+  Status: Ok
+  Log Messages:
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N invoke [1]
+    Program log: Instruction: Invest
+    Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL invoke [2]
+    Program log: Create
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]
+    Program log: Instruction: GetAccountDataSize
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 1595 of 166839 compute units
+    Program return: TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA pQAAAAAAAAA=
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program 11111111111111111111111111111111 invoke [3]
+    Program 11111111111111111111111111111111 success
+    Program log: Initialize the associated token account
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]
+    Program log: Instruction: InitializeImmutableOwner
+    Program log: Please upgrade to SPL Token 2022 for immutable owner support
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 1405 of 160334 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]
+    Program log: Instruction: InitializeAccount3
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4214 of 156505 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 27674 of 179682 compute units
+    Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: Transfer
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4645 of 134994 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: MintTo
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4492 of 128547 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program data: CPFf+3LHZ4whzG+NGKjJBAariDiGAFH6LZi6SBib/JpPqQpmeOHypwBe0LIAAAAAAQ==
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N consumed 77195 of 200000 compute units
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N success
+Transaction executed in slot 29:
+  Signature: 3Kfwuyz2w5W4rbPp2vBitvfuQ42MMHAiEDsSwN3X6jxE8Mntu7AWysG3xSQbSRVf1irab7tFpssb9nxLancsJ2sd
+  Status: Ok
+  Log Messages:
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N invoke [1]
+    Program log: Instruction: StakeTokens
+    Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL invoke [2]
+    Program log: Create
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]
+    Program log: Instruction: GetAccountDataSize
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 1595 of 180617 compute units
+    Program return: TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA pQAAAAAAAAA=
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program 11111111111111111111111111111111 invoke [3]
+    Program 11111111111111111111111111111111 success
+    Program log: Initialize the associated token account
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]
+    Program log: Instruction: InitializeImmutableOwner
+    Program log: Please upgrade to SPL Token 2022 for immutable owner support
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 1405 of 174112 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]
+    Program log: Instruction: InitializeAccount3
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4214 of 170281 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 23275 of 189038 compute units
+    Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: Transfer
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4645 of 149293 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N consumed 56735 of 200000 compute units
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N success
+Transaction executed in slot 29:
+  Signature: 2prvuMbzH5kaUK74keT5JmBMByzwAqQ3FajuvYSwoQ7ZuRZ23taBuFJj5CfgAyBnWnszn7HtwQfyxKbp2EcsehXR
+  Status: Ok
+  Log Messages:
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N invoke [1]
+    Program log: Instruction: StakeTokens
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: Transfer
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4645 of 178290 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N consumed 27738 of 200000 compute units
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N success
+Transaction executed in slot 30:
+  Signature: 2prvuMbzH5kaUK74keT5JmBMByzwAqQ3FajuvYSwoQ7ZuRZ23taBuFJj5CfgAyBnWnszn7HtwQfyxKbp2EcsehXR
+  Status: Ok
+  Log Messages:
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N invoke [1]
+    Program log: Instruction: StakeTokens
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: Transfer
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4645 of 178290 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N consumed 27738 of 200000 compute units
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N success
+Transaction executed in slot 30:
+  Signature: 3rWR5THMUkn459maiFChTru3vHv7kMXPwrLqxRbSL2LuJdWYa1rx5wmAPaThuhUTFibx5rZ6hrfhiGkGsiJUqRaY
+  Status: Ok
+  Log Messages:
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N invoke [1]
+    Program log: Instruction: StakeTokens
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: Transfer
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4645 of 178288 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N consumed 27740 of 200000 compute units
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N success
+Transaction executed in slot 31:
+  Signature: 3rWR5THMUkn459maiFChTru3vHv7kMXPwrLqxRbSL2LuJdWYa1rx5wmAPaThuhUTFibx5rZ6hrfhiGkGsiJUqRaY
+  Status: Ok
+  Log Messages:
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N invoke [1]
+    Program log: Instruction: StakeTokens
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: Transfer
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4645 of 178288 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N consumed 27740 of 200000 compute units
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N success
+Transaction executed in slot 31:
+  Signature: 4nxd7cFEF739uspiJuMvjKsunTH1b3NzGg8rZJ7RieDerNH2XTqvtRNeMxYqL8DiUTPMNfSm8Z2kMeU3edXTnF61
+  Status: Ok
+  Log Messages:
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N invoke [1]
+    Program log: Instruction: StakeTokens
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: Transfer
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4645 of 172288 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N consumed 33740 of 200000 compute units
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N success
+Transaction executed in slot 32:
+  Signature: 4nxd7cFEF739uspiJuMvjKsunTH1b3NzGg8rZJ7RieDerNH2XTqvtRNeMxYqL8DiUTPMNfSm8Z2kMeU3edXTnF61
+  Status: Ok
+  Log Messages:
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N invoke [1]
+    Program log: Instruction: StakeTokens
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: Transfer
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4645 of 172288 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N consumed 33740 of 200000 compute units
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N success
+Transaction executed in slot 32:
+  Signature: o9BRx5oobPM1dMnXYeym2vBh8vghaXcHLtgRd8ZscXHQU4H5A92q59ntdDdnnFWmnv62SqAKzyNZoLQ52MUB3Mv
+  Status: Error processing Instruction 0: custom program error: 0x1770
+  Log Messages:
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N invoke [1]
+    Program log: Instruction: DisburseToOriginator
+    Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL invoke [2]
+    Program log: Create
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]
+    Program log: Instruction: GetAccountDataSize
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 1595 of 186367 compute units
+    Program return: TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA pQAAAAAAAAA=
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program 11111111111111111111111111111111 invoke [3]
+    Program 11111111111111111111111111111111 success
+    Program log: Initialize the associated token account
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]
+    Program log: Instruction: InitializeImmutableOwner
+    Program log: Please upgrade to SPL Token 2022 for immutable owner support
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 1405 of 179862 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]
+    Program log: Instruction: InitializeAccount3
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4214 of 176031 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 20275 of 191788 compute units
+    Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program log: AnchorError thrown in programs/edufi/src/instructions/disburse.rs:62. Error Code: NotAuthorized. Error Number: 6000. Error Message: Caller is not authorized to perform this action.
+    Program log: Left:
+    Program log: 2QAHbnPzXo41i5sYKU2mysbGww11Vsc39sK8UatGND8J
+    Program log: Right:
+    Program log: FC5PHoEAyPMDWigybJX6EzJFC4y9k8rtmzn49S7LNqXj
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N consumed 45307 of 200000 compute units
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N failed: custom program error: 0x1770
+Transaction executed in slot 33:
+  Signature: 4qA15KrbciXfxQvsyiYbpthCxbHSYGac9UD1pF7Y9bSucNgLRJto8VzGkmrSsTcZB8BxrpLd24QKUKzhJaXj3qXC
+  Status: Ok
+  Log Messages:
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N invoke [1]
+    Program log: Instruction: DisburseToOriginator
+    Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL invoke [2]
+    Program log: Create
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]
+    Program log: Instruction: GetAccountDataSize
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 1595 of 186367 compute units
+    Program return: TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA pQAAAAAAAAA=
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program 11111111111111111111111111111111 invoke [3]
+    Program 11111111111111111111111111111111 success
+    Program log: Initialize the associated token account
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]
+    Program log: Instruction: InitializeImmutableOwner
+    Program log: Please upgrade to SPL Token 2022 for immutable owner support
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 1405 of 179862 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]
+    Program log: Instruction: InitializeAccount3
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4214 of 176031 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 20275 of 191788 compute units
+    Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: Transfer
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4645 of 155467 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program data: G/s9mIL8cDj2svCz/OF+THM0TjMZVFGD8iWigPuQoMZlPgO1gF3/dQCgrLkDAAAAinm0aQAAAAA=
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N consumed 50870 of 200000 compute units
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N success
+Transaction executed in slot 33:
+  Signature: 4MLqqTtpuiSPtShJkydmHaSjkQXG1YwcpZeyQjT5EtMZaRDHo7cySsDUoRgz55fNeiodMaCzJfJQhC4F6z3TZUor
+  Status: Ok
+  Log Messages:
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N invoke [1]
+    Program log: Instruction: RecordRepayment
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: Transfer
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4645 of 171626 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N consumed 34638 of 200000 compute units
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N success
+Transaction executed in slot 34:
+  Signature: 4MLqqTtpuiSPtShJkydmHaSjkQXG1YwcpZeyQjT5EtMZaRDHo7cySsDUoRgz55fNeiodMaCzJfJQhC4F6z3TZUor
+  Status: Ok
+  Log Messages:
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N invoke [1]
+    Program log: Instruction: RecordRepayment
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: Transfer
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4645 of 171626 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N consumed 34638 of 200000 compute units
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N success
+Transaction executed in slot 34:
+  Signature: cmPcxnMwrSn8NFdmAXZVftvZDr5ifDVWarYoiUXBbBGKLjYtroYVtufD9VxG4rV3uJ4U5njj5BhBsYoJ8y6vN29
+  Status: Ok
+  Log Messages:
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N invoke [1]
+    Program log: Instruction: DistributeYield
+    Program data: 5XI4dL2LzFQAoKy5AwAAAABoiQkAAAAA
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N consumed 10368 of 200000 compute units
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N success
+Transaction executed in slot 35:
+  Signature: cmPcxnMwrSn8NFdmAXZVftvZDr5ifDVWarYoiUXBbBGKLjYtroYVtufD9VxG4rV3uJ4U5njj5BhBsYoJ8y6vN29
+  Status: Ok
+  Log Messages:
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N invoke [1]
+    Program log: Instruction: DistributeYield
+    Program data: 5XI4dL2LzFQAoKy5AwAAAABoiQkAAAAA
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N consumed 10368 of 200000 compute units
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N success
+Transaction executed in slot 35:
+  Signature: 3hSVVuHWsKjmixNmJQ99TkKhjW9XmbaB3MdNgcWJ8ZYFM8BbBC1U9cFvggwV25aGcjZhuStuZb6UVWvDSQbrn8ip
+  Status: Ok
+  Log Messages:
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N invoke [1]
+    Program log: Instruction: Redeem
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: Transfer
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4645 of 179040 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: Burn
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4707 of 172606 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N consumed 33292 of 200000 compute units
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N success
+Transaction executed in slot 36:
+  Signature: 3hSVVuHWsKjmixNmJQ99TkKhjW9XmbaB3MdNgcWJ8ZYFM8BbBC1U9cFvggwV25aGcjZhuStuZb6UVWvDSQbrn8ip
+  Status: Ok
+  Log Messages:
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N invoke [1]
+    Program log: Instruction: Redeem
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: Transfer
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4645 of 179040 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: Burn
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4707 of 172606 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N consumed 33292 of 200000 compute units
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N success
+Transaction executed in slot 36:
+  Signature: 3nHza9Ctf8izKmkz3y2txYVw3GxUYJ9kp2Pkh45MnXgGpJXFCbZofXRe8QTUqmym8rGcq4Cn5Whx1hUMTUoHEkBm
+  Status: Ok
+  Log Messages:
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N invoke [1]
+    Program log: Instruction: Redeem
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: Transfer
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4645 of 179040 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: Burn
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4707 of 172606 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N consumed 33292 of 200000 compute units
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N success
+Transaction executed in slot 37:
+  Signature: 3nHza9Ctf8izKmkz3y2txYVw3GxUYJ9kp2Pkh45MnXgGpJXFCbZofXRe8QTUqmym8rGcq4Cn5Whx1hUMTUoHEkBm
+  Status: Ok
+  Log Messages:
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N invoke [1]
+    Program log: Instruction: Redeem
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: Transfer
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4645 of 179040 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: Burn
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4707 of 172606 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N consumed 33292 of 200000 compute units
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N success
+Transaction executed in slot 37:
+  Signature: 48ch6f39H4Lf4TSRkun1ge3ksJW8xxYUsNqc1L1YGVyXX2QWfJFLDXzsjdYzunnBQyhJjvDZyGes4YEswRFqWR2b
+  Status: Ok
+  Log Messages:
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N invoke [1]
+    Program log: Instruction: Redeem
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: Transfer
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4645 of 177538 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: Burn
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4707 of 171104 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N consumed 34794 of 200000 compute units
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N success
+Transaction executed in slot 38:
+  Signature: 48ch6f39H4Lf4TSRkun1ge3ksJW8xxYUsNqc1L1YGVyXX2QWfJFLDXzsjdYzunnBQyhJjvDZyGes4YEswRFqWR2b
+  Status: Ok
+  Log Messages:
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N invoke [1]
+    Program log: Instruction: Redeem
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: Transfer
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4645 of 177538 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: Burn
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4707 of 171104 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N consumed 34794 of 200000 compute units
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N success
+Transaction executed in slot 38:
+  Signature: 3gi3rfZxhqR3kr2o3GSY3Cp6dMS5xzPyZApvM2iWcgQhAzzAf7BSm71CCpfJmPNHtMq6Du29ev6SoceTDDtpujhe
+  Status: Ok
+  Log Messages:
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N invoke [1]
+    Program log: Instruction: Redeem
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: Transfer
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4645 of 177538 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: Burn
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4707 of 171104 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N consumed 34794 of 200000 compute units
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N success
+Transaction executed in slot 39:
+  Signature: 3gi3rfZxhqR3kr2o3GSY3Cp6dMS5xzPyZApvM2iWcgQhAzzAf7BSm71CCpfJmPNHtMq6Du29ev6SoceTDDtpujhe
+  Status: Ok
+  Log Messages:
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N invoke [1]
+    Program log: Instruction: Redeem
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: Transfer
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4645 of 177538 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: Burn
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4707 of 171104 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N consumed 34794 of 200000 compute units
+    Program 9E8vaNxjSSRGhpnv9PwjVfBdFjS2QuF5PwiDz6SVAk9N success

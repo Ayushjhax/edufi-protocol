@@ -1,0 +1,14 @@
+[workspace]
+members = [
+    "programs/edufi",
+]
+
+[workspace.dependencies]
+anchor-lang = "0.32.1"
+anchor-spl = "0.32.1"
+
+[patch.crates-io]
+blake3 = { git = "https://github.com/BLAKE3-team/BLAKE3.git", rev = "1.5.4" }
+
+[profile.release]
+overflow-checks = true
