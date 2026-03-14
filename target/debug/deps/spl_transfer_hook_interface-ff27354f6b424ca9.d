@@ -1,0 +1,9 @@
+/Users/ayush/Desktop/PLANED/edufi-protocol/target/debug/deps/spl_transfer_hook_interface-ff27354f6b424ca9.d: /Users/ayush/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/spl-transfer-hook-interface-0.10.0/src/lib.rs /Users/ayush/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/spl-transfer-hook-interface-0.10.0/src/error.rs /Users/ayush/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/spl-transfer-hook-interface-0.10.0/src/instruction.rs /Users/ayush/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/spl-transfer-hook-interface-0.10.0/src/offchain.rs /Users/ayush/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/spl-transfer-hook-interface-0.10.0/src/onchain.rs
+
+/Users/ayush/Desktop/PLANED/edufi-protocol/target/debug/deps/libspl_transfer_hook_interface-ff27354f6b424ca9.rmeta: /Users/ayush/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/spl-transfer-hook-interface-0.10.0/src/lib.rs /Users/ayush/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/spl-transfer-hook-interface-0.10.0/src/error.rs /Users/ayush/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/spl-transfer-hook-interface-0.10.0/src/instruction.rs /Users/ayush/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/spl-transfer-hook-interface-0.10.0/src/offchain.rs /Users/ayush/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/spl-transfer-hook-interface-0.10.0/src/onchain.rs
+
+/Users/ayush/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/spl-transfer-hook-interface-0.10.0/src/lib.rs:
+/Users/ayush/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/spl-transfer-hook-interface-0.10.0/src/error.rs:
+/Users/ayush/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/spl-transfer-hook-interface-0.10.0/src/instruction.rs:
+/Users/ayush/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/spl-transfer-hook-interface-0.10.0/src/offchain.rs:
+/Users/ayush/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/spl-transfer-hook-interface-0.10.0/src/onchain.rs:
